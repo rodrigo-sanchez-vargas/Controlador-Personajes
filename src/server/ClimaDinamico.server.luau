@@ -17,7 +17,7 @@ local climas = {
         haze = 0.2,
         cloudCover = 0,
         cloudDensity = 0,
-        duracion = 180,
+        duracion = 90,
     },
 
     nubes = {
@@ -33,7 +33,7 @@ local climas = {
         haze = 2.5,
         cloudCover = 0.8,
         cloudDensity = 0.7,
-        duracion = 120,        
+        duracion = 180,        
     },
 
     lluvia = {
